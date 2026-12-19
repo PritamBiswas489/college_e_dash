@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "EduTrack | College Attendance",
+  title: "Paschim Bango college e-attendance",
   description: "College e-attendance administration dashboard",
 };
 

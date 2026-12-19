@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f6f7fb;
-  --foreground: #172033;
+  --background: #faf6f0;
+  --foreground: #34251f;
+  --gerua: #a64c27;
+  --gerua-dark: #71341f;
+  --gerua-light: #faeee3;
 }
 
 body {
@@ -17,4 +20,4 @@ button, input, select, textarea { font: inherit; }
 button { cursor: pointer; }
 
 .scrollbar-thin::-webkit-scrollbar { width: 6px; height: 6px; }
-.scrollbar-thin::-webkit-scrollbar-thumb { background: #d4dae5; border-radius: 999px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #dbc5b5; border-radius: 999px; }
